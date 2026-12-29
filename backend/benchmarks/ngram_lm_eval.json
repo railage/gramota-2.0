@@ -1,0 +1,16 @@
+{
+  "corpus": "UD_Russian-SynTagRus (train-a + train-b + train-c)",
+  "train_sentences": 68845,
+  "train_tokens": 978337,
+  "vocab_size": 122199,
+  "unique_bigrams": 647203,
+  "unique_trigrams": 898082,
+  "discount_d2": 0.8454,
+  "discount_d3": 0.9415,
+  "train_time_s": 7.37,
+  "model_size_mb": 25.43,
+  "dev_sentences": 8798,
+  "dev_tokens": 132437,
+  "oov_rate": 0.0936,
+  "kneser_ney_perplexity": 4348.76
+}

@@ -1,0 +1,5 @@
+method,vocab_size,build_time_s,delta_ram_mb,query_total_ms,avg_ms_per_word,top1_acc,top3_acc
+Wagner-Fischer (Baseline),1537783,0.0,0.0,27309.51,910.317,0.8667,0.9667
+BK-Tree + Noisy Channel (100k),100000,11.333,0.0,5797.23,193.241,0.9667,0.9667
+SymSpell + Noisy Channel (100k),100000,3.889,0.0,139.61,4.654,0.9667,0.9667
+SymSpell + Noisy Channel (Full),1471204,20.846,0.0,1159.0,38.633,1.0,1.0

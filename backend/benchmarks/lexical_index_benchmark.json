@@ -1,0 +1,42 @@
+[
+  {
+    "method": "Wagner-Fischer (Baseline)",
+    "vocab_size": 1537783,
+    "build_time_s": 0.0,
+    "delta_ram_mb": 0.0,
+    "query_total_ms": 27309.51,
+    "avg_ms_per_word": 910.317,
+    "top1_acc": 0.8667,
+    "top3_acc": 0.9667
+  },
+  {
+    "method": "BK-Tree + Noisy Channel (100k)",
+    "vocab_size": 100000,
+    "build_time_s": 11.333,
+    "delta_ram_mb": 0.0,
+    "query_total_ms": 5797.23,
+    "avg_ms_per_word": 193.241,
+    "top1_acc": 0.9667,
+    "top3_acc": 0.9667
+  },
+  {
+    "method": "SymSpell + Noisy Channel (100k)",
+    "vocab_size": 100000,
+    "build_time_s": 3.889,
+    "delta_ram_mb": 0.0,
+    "query_total_ms": 139.61,
+    "avg_ms_per_word": 4.654,
+    "top1_acc": 0.9667,
+    "top3_acc": 0.9667
+  },
+  {
+    "method": "SymSpell + Noisy Channel (Full)",
+    "vocab_size": 1471204,
+    "build_time_s": 20.846,
+    "delta_ram_mb": 0.0,
+    "query_total_ms": 1159.0,
+    "avg_ms_per_word": 38.633,
+    "top1_acc": 1.0,
+    "top3_acc": 1.0
+  }
+]
